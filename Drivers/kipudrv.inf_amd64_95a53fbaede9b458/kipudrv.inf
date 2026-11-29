@@ -1,0 +1,257 @@
+;
+; Copyright(C) 2023-2024 Advanced Micro Devices, Inc. All rights Reserved.
+;
+; kipudrv.inf
+;
+
+[Version]
+Signature="$WINDOWS NT$"
+Class=System
+ClassGuid={4d36e97d-e325-11ce-bfc1-08002be10318}
+Provider=%ManufacturerName%
+CatalogFile=kipudrv.cat
+DriverVer = 02/13/2024,10.1109.0008.128
+PnpLockdown=1
+
+[DestinationDirs]
+Drivers_Dir = 13
+Drivers_Dir_win10 = 13
+IPUDriver.CopyMisc = 11, AMD
+IPUDriver.XRT = 11, AMD
+IpuDriver.dpu = 11, AMD\DPU_Sequence
+IpuDriver.phx = 11, AMD\0x1502 ; AMD\0x1502
+
+
+[SourceDisksNames]
+1 = %DiskName%,,,""
+
+[SourceDisksFiles]
+kipudrv_win10.sys  = 1,,
+kipudrv.sys  = 1,,
+ipu.sbin = 1
+ipu_pasid.sbin = 1
+aks.dll = 1
+akskernels.dll = 1
+amd_taau_ops.rml_plugin.dll = 1
+concrt140.dll = 1
+msvcp140.dll = 1
+RadeonML.dll = 1
+RadeonML_aks.dll = 1
+trace-logging-aks.dll = 1
+RadeonML_DirectML.dll = 1
+RadeonML_ipu.dll = 1
+RadeonML_tvm.dll = 1
+tvm_runtime.dll = 1
+json-c.dll = 1
+libprotobuf.dll = 1
+mem-manager.dll = 1
+runner.dll = 1
+target-factory.dll = 1
+vart-trace.dll = 1
+trace-logging.dll = 1
+unilog.dll = 1
+util.dll = 1
+vcruntime140_1.dll = 1
+xir.dll = 1
+xdp_core.dll = 1
+xdp_ml_timeline_plugin.dll = 1
+xrt_core.dll = 1
+amd_xrt_core.dll = 1
+xrt_coreutil.dll = 1
+graph-engine.dll = 1
+1x4_v0_122.xclbin = 1
+ipulib-static.lib = 1
+1x4_2.5.0.189-1.xclbin = 1
+1x4.xclbin = 1
+1x4_2.5.0.259-365.xclbin = 1
+1x4_3.5.0.0-949.xclbin = 1
+5x4_3.5.0.0-950.xclbin = 1
+1x4_3.5.0.0-1505.xclbin = 1
+4x4_3.5.0.0-1506.xclbin = 1
+1x4_3.5.0.0-1562.xclbin = 1
+4x4_3.5.0.0-1561.xclbin = 1
+1x4_3.5.0.0-1791.xclbin = 1
+4x4_3.5.0.0-1792.xclbin =1
+aieml_gemm_asr.xclbin = 1
+aieml_gemm_asr.json = 1
+aieml_gemm_vm_phx_4x4.xclbin = 1
+aieml_gemm_vm_phx_4x4.json = 1
+aieml_gemm_vm_phx_4x4_bf16.xclbin = 1
+aieml_gemm_vm_phx_4x4_bf16.json = 1
+aieml_gemm_asr_qdq.xclbin = 1
+aieml_gemm_asr_qdq.json = 1
+onnxruntime.dll = 1
+onnxruntime_vitisai_ep.dll = 1
+flexmlrt.dll = 1
+maize.dll = 1
+tvm_ipu_runtime.dll = 1
+tvm_ipu.dll = 1
+xbutil.exe = 1
+df_bw.txt = 1, DPU_Sequence
+tct_1col.txt = 1, DPU_Sequence
+validate_phx.xclbin = 1
+
+[IPUDriver.CopyMisc]
+ipu.sbin
+ipu_pasid.sbin
+aks.dll
+trace-logging-aks.dll
+akskernels.dll
+amd_taau_ops.rml_plugin.dll
+concrt140.dll
+msvcp140.dll
+RadeonML.dll
+RadeonML_aks.dll
+RadeonML_DirectML.dll
+RadeonML_ipu.dll
+RadeonML_tvm.dll
+tvm_runtime.dll
+json-c.dll
+libprotobuf.dll
+mem-manager.dll
+runner.dll
+target-factory.dll
+vart-trace.dll
+trace-logging.dll
+unilog.dll
+util.dll
+vcruntime140_1.dll
+xir.dll
+xrt_core.dll
+amd_xrt_core.dll
+xrt_coreutil.dll
+graph-engine.dll
+1x4_v0_122.xclbin
+ipulib-static.lib
+1x4_2.5.0.189-1.xclbin
+1x4.xclbin
+1x4_2.5.0.259-365.xclbin
+1x4_3.5.0.0-949.xclbin
+5x4_3.5.0.0-950.xclbin
+1x4_3.5.0.0-1505.xclbin
+4x4_3.5.0.0-1506.xclbin
+1x4_3.5.0.0-1562.xclbin
+4x4_3.5.0.0-1561.xclbin
+1x4_3.5.0.0-1791.xclbin
+4x4_3.5.0.0-1792.xclbin
+aieml_gemm_asr.xclbin
+aieml_gemm_asr.json
+aieml_gemm_vm_phx_4x4.xclbin
+aieml_gemm_vm_phx_4x4.json
+aieml_gemm_vm_phx_4x4_bf16.xclbin
+aieml_gemm_vm_phx_4x4_bf16.json
+aieml_gemm_asr_qdq.xclbin
+aieml_gemm_asr_qdq.json
+onnxruntime.dll
+onnxruntime_vitisai_ep.dll
+flexmlrt.dll
+maize.dll
+tvm_ipu_runtime.dll
+tvm_ipu.dll
+
+;*****************************************
+; Install Section
+;*****************************************
+[Manufacturer]
+%ManufacturerName%=AMD,NTx86,NTamd64.10.0...14393,NTamd64.10.0...22000
+
+[AMD.NTx86]
+%kipudrv.DeviceDesc% = kipudrv_Device,PCI\VEN_1022&DEV_1502
+
+[AMD.NTamd64.10.0...22000]
+%kipudrv.DeviceDesc% = kipudrv_Device,PCI\VEN_1022&DEV_1502
+
+[AMD.NTamd64.10.0...14393]
+%kipudrv.DeviceDesc% = kipudrv_Device_win10,PCI\VEN_1022&DEV_1502
+
+[kipudrv_Device.NT]
+CopyFiles=Drivers_Dir, IPUDriver.CopyMisc, IPUDriver.XRT, IpuDriver.dpu, IpuDriver.phx
+AddReg = IPU.AddReg
+
+[kipudrv_Device_win10.NT]
+CopyFiles=Drivers_Dir_win10, IPUDriver.CopyMisc, IPUDriver.XRT, IpuDriver.dpu, IpuDriver.phx
+AddReg = IPU.AddReg
+
+[kipudrv_Device.NT.HW]
+Include = machine.inf
+Needs = PciD3ColdSupported.HW
+AddReg = IPUHW.AddReg
+
+[kipudrv_Device_win10.NT.HW]
+Include = machine.inf
+Needs = PciD3ColdSupported.HW
+AddReg = IPUHW.AddReg
+
+[Drivers_Dir]
+kipudrv.sys
+
+[Drivers_Dir_win10]
+kipudrv_win10.sys
+
+[IPUDriver.XRT]
+xbutil.exe
+xdp_core.dll
+xdp_ml_timeline_plugin.dll
+
+[IpuDriver.phx]
+validate.xclbin, validate_phx.xclbin
+
+[IpuDriver.dpu]
+df_bw.txt
+tct_1col.txt
+
+[IPU.AddReg]
+;HKR,,AddRegKey,0x10001,0
+
+;-------------- Service installation
+[kipudrv_Device.NT.Services]
+AddService = kipudrv,%SPSVCINST_ASSOCSERVICE%, kipudrv_Service_Inst
+
+[kipudrv_Device_win10.NT.Services]
+AddService = kipudrv,%SPSVCINST_ASSOCSERVICE%, kipudrv_Service_Inst_win10
+
+; -------------- kipudrv driver install sections
+[kipudrv_Service_Inst]
+DisplayName    = %kipudrv.SVCDESC%
+ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
+StartType      = 3               ; SERVICE_DEMAND_START
+ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
+AddReg         = kipudrv_Service_Inst_AddReg
+ServiceBinary  = %13%\kipudrv.sys
+
+[kipudrv_Service_Inst_win10]
+DisplayName    = %kipudrv.SVCDESC%
+ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
+StartType      = 3               ; SERVICE_DEMAND_START
+ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
+AddReg         = kipudrv_Service_Inst_AddReg
+ServiceBinary  = %13%\kipudrv_win10.sys
+
+[kipudrv_Service_Inst_AddReg]
+HKR,Parameters,DmaRemappingCompatible,0x00010001,1    ; where 1 = opt-in
+
+[IPUHW.AddReg]
+HKR,Interrupt Management,,0x00000010
+HKR,Interrupt Management\MessageSignaledInterruptProperties,,0x00000010
+HKR,Interrupt Management\MessageSignaledInterruptProperties,MSISupported,0x00010001,1
+HKR,Interrupt Management\MessageSignaledInterruptProperties,MessageNumberLimit,0x00010001,32
+HKR,"WDF","WdfDirectedPowerTransitionEnable",0x00010001,1
+HKR,IPU DriverStore,IPUDriverStore,,%13%
+
+[kipudrv_Device.NT.Wdf]
+KmdfService =  kipudrv, kipudrv_wdfsect
+
+[kipudrv_Device_win10.NT.Wdf]
+KmdfService =  kipudrv, kipudrv_wdfsect
+
+[kipudrv_wdfsect]
+KmdfLibraryVersion = 1.15
+
+[Strings]
+SPSVCINST_ASSOCSERVICE= 0x00000002
+ManufacturerName="AMD"
+ClassName="System"
+DiskName = "AMD IPU driver Installation Disk"
+kipudrv.DeviceDesc = "AMD IPU Device"
+kipudrv.SVCDESC = "AMD IPU Driver Service"
+

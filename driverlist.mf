@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<drivers>
+<item>
+<devicename><![CDATA[AMD SMBUS]]></devicename>
+<deviceclass><![CDATA[System]]></deviceclass>
+<inf><![CDATA[AMDInterface.inf]]></inf>
+<deviceids><![CDATA[PCI\VEN_1022&DEV_790B&SUBSYS_790B1022&REV_71]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD SMBUS]]></filename>
+<version><![CDATA[2.0.0.14]]></version>
+<driverdate><![CDATA[2023-7-18]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[Realtek Bluetooth Adapter]]></devicename>
+<deviceclass><![CDATA[Bluetooth]]></deviceclass>
+<inf><![CDATA[RtkFilter.inf]]></inf>
+<deviceids><![CDATA[USB\VID_0BDA&PID_B85B&REV_0000]]></deviceids>
+<os>111</os>
+<filename><![CDATA[Realtek Bluetooth Adapter]]></filename>
+<version><![CDATA[1.9.1051.3009]]></version>
+<driverdate><![CDATA[2022-9-21]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[Realtek Gaming 2.5GbE Family Controller #3]]></devicename>
+<deviceclass><![CDATA[Net]]></deviceclass>
+<inf><![CDATA[rt25cx21x64.inf]]></inf>
+<deviceids><![CDATA[PCI\VEN_10EC&DEV_8125&SUBSYS_012310EC&REV_05]]></deviceids>
+<os>111</os>
+<filename><![CDATA[Realtek Gaming 2.5GbE Family Controller #3]]></filename>
+<version><![CDATA[1125.13.424.2023]]></version>
+<driverdate><![CDATA[2023-4-24]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[AMD GPIO Controller]]></devicename>
+<deviceclass><![CDATA[System]]></deviceclass>
+<inf><![CDATA[amdgpio2.inf]]></inf>
+<deviceids><![CDATA[ACPI\VEN_AMDI&DEV_0030]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD GPIO Controller]]></filename>
+<version><![CDATA[2.2.0.130]]></version>
+<driverdate><![CDATA[2022-9-15]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[High Definition Audio Bus]]></devicename>
+<deviceclass><![CDATA[System]]></deviceclass>
+<inf><![CDATA[amdafd.inf]]></inf>
+<deviceids><![CDATA[PCI\VEN_1002&DEV_1640&SUBSYS_16401002&REV_00]]></deviceids>
+<os>111</os>
+<filename><![CDATA[High Definition Audio Bus]]></filename>
+<version><![CDATA[22.20.0.1]]></version>
+<driverdate><![CDATA[2022-9-14]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[PCI Express Root Port]]></devicename>
+<deviceclass><![CDATA[System]]></deviceclass>
+<inf><![CDATA[amdusb4pcifilter.inf]]></inf>
+<deviceids><![CDATA[PCI\VEN_1022&DEV_14EF&SUBSYS_14531022&REV_00]]></deviceids>
+<os>111</os>
+<filename><![CDATA[PCI Express Root Port]]></filename>
+<version><![CDATA[1.0.0.9]]></version>
+<driverdate><![CDATA[2023-6-15]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[AMD Audio CoProcessor]]></devicename>
+<deviceclass><![CDATA[System]]></deviceclass>
+<inf><![CDATA[amdacpbus.inf]]></inf>
+<deviceids><![CDATA[PCI\VEN_1022&DEV_15E2&SUBSYS_15E21022&REV_63]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD Audio CoProcessor]]></filename>
+<version><![CDATA[6.0.0.90]]></version>
+<driverdate><![CDATA[2024-4-30]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[AMD Micro PEP Device]]></devicename>
+<deviceclass><![CDATA[System]]></deviceclass>
+<inf><![CDATA[AmdMicroPEP.inf]]></inf>
+<deviceids><![CDATA[ACPI\VEN_AMDI&DEV_0009]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD Micro PEP Device]]></filename>
+<version><![CDATA[1.0.42.0]]></version>
+<driverdate><![CDATA[2023-10-2]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[AMD IPU Device]]></devicename>
+<deviceclass><![CDATA[System]]></deviceclass>
+<inf><![CDATA[kipudrv.inf]]></inf>
+<deviceids><![CDATA[PCI\VEN_1022&DEV_1502&SUBSYS_15021022&REV_00]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD IPU Device]]></filename>
+<version><![CDATA[10.1109.8.128]]></version>
+<driverdate><![CDATA[2024-2-13]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[AMD PCI]]></devicename>
+<deviceclass><![CDATA[System]]></deviceclass>
+<inf><![CDATA[AMDInterface.inf]]></inf>
+<deviceids><![CDATA[PCI\VEN_1022&DEV_14EC&SUBSYS_14EC1022&REV_00]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD PCI]]></filename>
+<version><![CDATA[2.0.0.14]]></version>
+<driverdate><![CDATA[2023-7-18]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[AMD PPM Provisioning File]]></devicename>
+<deviceclass><![CDATA[System]]></deviceclass>
+<inf><![CDATA[amdppmpf.inf]]></inf>
+<deviceids><![CDATA[ACPI\VEN_AMDI&DEV_0052]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD PPM Provisioning File]]></filename>
+<version><![CDATA[8.0.0.27]]></version>
+<driverdate><![CDATA[2023-12-17]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[Realtek 8852BE Wireless LAN WiFi 6 PCI-E NIC]]></devicename>
+<deviceclass><![CDATA[Net]]></deviceclass>
+<inf><![CDATA[netrtwlane601.inf]]></inf>
+<deviceids><![CDATA[PCI\VEN_10EC&DEV_B852&SUBSYS_B85210EC&REV_00]]></deviceids>
+<os>111</os>
+<filename><![CDATA[Realtek 8852BE Wireless LAN WiFi 6 PCI-E NIC]]></filename>
+<version><![CDATA[6001.15.123.302]]></version>
+<driverdate><![CDATA[2022-9-13]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[AMD High Definition Audio Device]]></devicename>
+<deviceclass><![CDATA[MEDIA]]></deviceclass>
+<inf><![CDATA[AtihdWT6.inf]]></inf>
+<deviceids><![CDATA[HDAUDIO\FUNC_01&VEN_1002&DEV_AA01&SUBSYS_00AA0100&REV_1008]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD High Definition Audio Device]]></filename>
+<version><![CDATA[10.0.1.30]]></version>
+<driverdate><![CDATA[2023-7-27]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[AMD Radeon 780M Graphics]]></devicename>
+<deviceclass><![CDATA[Display]]></deviceclass>
+<inf><![CDATA[u0403196.inf]]></inf>
+<deviceids><![CDATA[PCI\VEN_1002&DEV_15BF&SUBSYS_01241002&REV_C1]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD Radeon 780M Graphics]]></filename>
+<version><![CDATA[31.0.24033.1003]]></version>
+<driverdate><![CDATA[2024-5-8]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[AMD-Windows Support Components]]></devicename>
+<deviceclass><![CDATA[SoftwareComponent]]></deviceclass>
+<inf><![CDATA[amdwin-u0403196.inf]]></inf>
+<deviceids><![CDATA[SWC\AMDWIN-23.40]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD-Windows Support Components]]></filename>
+<version><![CDATA[31.0.24033.1003]]></version>
+<driverdate><![CDATA[2024-5-8]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[AMD-OpenCL User Mode Driver]]></devicename>
+<deviceclass><![CDATA[SoftwareComponent]]></deviceclass>
+<inf><![CDATA[amdocl.inf]]></inf>
+<deviceids><![CDATA[SWC\AMDOCL-23.40]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD-OpenCL User Mode Driver]]></filename>
+<version><![CDATA[31.0.24033.1003]]></version>
+<driverdate><![CDATA[2024-5-8]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[AMD PSP 11.0 Device]]></devicename>
+<deviceclass><![CDATA[SecurityDevices]]></deviceclass>
+<inf><![CDATA[amdpsp.inf]]></inf>
+<deviceids><![CDATA[PCI\VEN_1022&DEV_15C7&SUBSYS_15C71022&REV_00]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD PSP 11.0 Device]]></filename>
+<version><![CDATA[5.26.0.0]]></version>
+<driverdate><![CDATA[2023-7-31]]></driverdate>
+</item>
+<item>
+<devicename><![CDATA[AMD-Dynamic Audio Noise Supression]]></devicename>
+<deviceclass><![CDATA[SoftwareComponent]]></deviceclass>
+<inf><![CDATA[AMDFDANS.inf]]></inf>
+<deviceids><![CDATA[SWC\AMDFDANS-1.0.0]]></deviceids>
+<os>111</os>
+<filename><![CDATA[AMD-Dynamic Audio Noise Supression]]></filename>
+<version><![CDATA[1.0.2310.1]]></version>
+<driverdate><![CDATA[2022-12-12]]></driverdate>
+</item>
+</drivers>

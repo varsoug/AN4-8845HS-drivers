@@ -1,0 +1,103 @@
+;-----------------------------------------------
+;----------87dbd7fe748911a020322ce478d6f9d85d9bc8de
+; AMD Graphics Driver Component INF
+; AMD OpenGL Software Component INF
+;
+; Copyright(C) AMD 2007-2024
+;-----------------------------------------------
+
+[Version]
+Signature="$Windows NT$"
+Provider=%AMD%
+ClassGUID={5c4c3332-344d-483c-8739-259e934c9cc8}
+Class=SoftwareComponent
+DriverVer=05/08/2024, 31.0.24033.1003
+;;LayoutFile=layout.inf
+CatalogFile=amdocl.cat
+PnpLockdown=1
+
+[DestinationDirs]
+DefaultDestDir = 13
+OCL.System32 = 11
+OCL.Syswow64 = 10, SysWOW64
+Coinstaller_CopyFiles = 11
+
+[Manufacturer]
+%AMD% = AMD.Mfg, NTamd64.10.0...16299
+
+[AMD.Mfg.NTamd64.10.0...16299]
+%AMDOCLName%=AMDOCLDriver, SWC\AMDOCL-23.40
+
+[Strings]
+AMD        = "Advanced Micro Devices, Inc."
+AMDOCLName = "AMD-OpenCL User Mode Driver"
+DiskId     = "Advanced Micro Devices, Inc. Installation DISK (OpenCL)"
+REG_SZ         = 0x00000000
+REG_MULTI_SZ   = 0x00010000
+REG_EXPAND_SZ  = 0x00020000
+REG_BINARY     = 0x00000001
+REG_DWORD      = 0x00010001
+
+[AMDOCLDriver.NT]
+CopyFiles=AMDOCLDriver.NT.Copy
+CopyFiles=OCL.System32
+CopyFiles=OCL.Syswow64
+AddReg = AMDOCLDriverRegistry
+
+[AMDOCLDriver.NT.Services]
+AddService = ,2
+
+[AMDOCLDriverRegistry]
+HKR,,DriverStorePath,%REG_SZ%,%13%
+HKLM,"Software\AMD\EEU",CheckRegistration,%REG_SZ%,%13%
+
+[AMDOCLDriver.NT.Software]
+AddSoftware=AMDOCLComponent,,AMDOCLSoftware
+
+[AMDOCLSoftware]
+SoftwareType=1
+SoftwareBinary=regamdcomp.exe
+SoftwareArguments=x
+SoftwareVersion=23.40.177.11479
+
+[OCL.System32]
+OpenCL.dll,AMD_OpenCL64.dll,,0x00004020
+clinfo.exe,,,0x00004000
+amdmmcl.dll,,,0x00004000
+amdmmcl6.dll,,,0x00004000
+amdhip64.dll,,,0x00004000
+amd_comgr.dll,,,0x00004000
+amdhip64_6.dll,,,0x00004000
+amd_comgr_2.dll,,,0x00004000
+
+[OCL.Syswow64]
+OpenCL.dll,AMD_OpenCL32.dll,,0x00004020
+amd_comgr32.dll,,,0x00004000
+
+[AMDOCLDriver.NT.Copy]
+amdocl64.dll
+amdocl32.dll
+amdhsail32.dll
+amdhsail64.dll
+regamdcomp.exe
+
+[SourceDisksNames]
+1 = %DiskId%,,,""
+
+[SourceDisksFiles]
+amd_comgr.dll=1
+amd_comgr32.dll=1
+amd_comgr_2.dll=1
+amd_opencl32.dll=1
+amd_opencl64.dll=1
+amdhip64.dll=1
+amdhip64_6.dll=1
+amdhsail32.dll=1
+amdhsail64.dll=1
+amdmmcl.dll=1
+amdmmcl6.dll=1
+amdocl32.dll=1
+amdocl64.dll=1
+clinfo.exe=1
+regamdcomp.exe=1
+

@@ -1,0 +1,80 @@
+;-----------------------------------------------
+;----------2405201752-23.40.33.01-240508a1-403196C-AMD-Software-Adrenalin-Edition
+;----------87dbd7fe748911a020322ce478d6f9d85d9bc8de
+; AMD Graphics Driver Component INF
+; AMD Windows Software Component INF
+;
+; Copyright(C) AMD 2007-2024
+;-----------------------------------------------
+
+[Version]
+Signature="$Windows NT$"
+Provider=%AMD%
+ClassGUID={5c4c3332-344d-483c-8739-259e934c9cc8}
+Class=SoftwareComponent
+DriverVer=05/08/2024, 31.0.24033.1003
+;;LayoutFile=layout.inf
+CatalogFile=amdwin-u0403196.cat
+
+[DestinationDirs]
+DefaultDestDir = 11
+WIN.System32 = 11
+WIN.Syswow64 = 10, SysWOW64
+
+[Manufacturer]
+%AMD% = AMD.Mfg, NTamd64.10.0
+
+[AMD.Mfg.NTamd64.10.0]
+%AMDWINName%=AMDWINDriver, SWC\AMDWIN-23.40
+
+[Strings]
+AMD        = "Advanced Micro Devices, Inc."
+AMDWINName = "AMD-Windows Support Components"
+DiskId     = "Advanced Micro Devices, Inc. Installation DISK (AMDWIN)"
+REG_SZ         = 0x00000000
+REG_MULTI_SZ   = 0x00010000
+REG_EXPAND_SZ  = 0x00020000
+REG_BINARY     = 0x00000001
+REG_DWORD      = 0x00010001
+
+[AMDWINDriver.NT]
+CopyFiles=WIN.System32
+CopyFiles=WIN.Syswow64
+AddReg = AMDWINDriverRegistry
+
+[AMDWINDriverRegistry]
+
+[AMDWINDriver.NT.Services]
+AddService = ,2
+
+[WIN.System32]
+RapidFireServer64.dll,,,0x00004000
+dgtrayicon.exe,,,0x00004000
+Rapidfire64.dll,,,0x00004000
+amdlogum.exe,,,0x00004000
+amdfendr.ctz,,,0x00004000
+amdfendr.itz,,,0x00004000
+amdfendr.stz,,,0x00004000
+amdfendrmgr.stz,,,0x00004000
+amdfendrsr.etz,,,0x00004000
+
+[WIN.Syswow64]
+RapidFireServer.dll,,,0x00004000
+Rapidfire.dll,,,0x00004000
+
+[SourceDisksNames]
+1 = %DiskId%,,,""
+
+[SourceDisksFiles]
+amdfendr.ctz=1
+amdfendr.itz=1
+amdfendr.stz=1
+amdfendrmgr.stz=1
+amdfendrsr.etz=1
+amdlogum.exe=1
+dgtrayicon.exe=1
+rapidfire.dll=1
+rapidfire64.dll=1
+rapidfireserver.dll=1
+rapidfireserver64.dll=1
+
