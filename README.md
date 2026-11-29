@@ -1,9 +1,11 @@
-# Chatreey AN4 (AMD Ryzen 7 8845HS) — Driver Package
+# Chatreey AN4 (AMD Ryzen 7 8845HS) — Drivers & BIOS
 
-Official driver bundle for the **Chatreey AN4** mini PC, mirrored as-is from the official
-download page: [ru.chatreey.com/category-uncategorized-ru/an4](https://ru.chatreey.com/category-uncategorized-ru/an4/)
+Official driver bundle and BIOS update package for the **Chatreey AN4** mini PC, mirrored
+as-is from the official download page:
+[ru.chatreey.com/category-uncategorized-ru/an4](https://ru.chatreey.com/category-uncategorized-ru/an4/)
 
-The package contains all drivers for the AN4 (8845HS) for **Windows 10 / Windows 11**.
+The package contains all drivers for the AN4 (8845HS) for **Windows 10 / Windows 11**,
+plus the latest BIOS/EC firmware.
 
 ## Specifications
 
@@ -33,6 +35,7 @@ The package contains all drivers for the AN4 (8845HS) for **Windows 10 / Windows
 - `InstallDriver.cmd` — installs **all** drivers from `Drivers/` in one go (see below)
 - `unInstallDriver.cmd` — batch uninstaller
 - `驱动安装指导.docx` — vendor installation guide (Chinese)
+- `bios/AN4_8845HS_AUTO.zip` — BIOS + EC firmware update package (see below)
 
 ## How to install
 
@@ -49,6 +52,24 @@ The package contains all drivers for the AN4 (8845HS) for **Windows 10 / Windows
 - **Bluetooth:** run `wifi-bt/8852BE_Bluetooth_Drive/Install.cmd` as administrator
 - Any other device: via Device Manager → Update driver → point to the matching
   folder under `Drivers/`
+
+## BIOS update
+
+`bios/AN4_8845HS_AUTO.zip` (from the official site, June 2025) contains:
+
+- `8845HS/` — BIOS image `T_BIOS_XinAoDa_PHX_FP7R2_0002.BIN` with AMI flashing tools
+  (`AFUWINGUIx64.EXE` / `AFUWINx64.EXE`, run `flash.bat` as administrator)
+- `EC/` — Embedded Controller firmware `T_StarRiver7_EC_0004.bin` with DOS/EFI/Windows
+  flash tools
+- `StarRiver-EC.exe` — standalone EC update utility
+
+Per the vendor, this update *"fixes an error that caused some AN4 systems to not install
+properly."*
+
+> **Warning:** flashing the BIOS/EC carries risk — if interrupted, the system may become
+> unbootable. Proceed only with a stable power supply, and follow the vendor's video
+> guide: [install BIOS.mp4](https://drive.google.com/file/d/1-DDt01nQdPZx_ry4COZhLjb-3KHNUemR/view)
+> (also linked on the official product page).
 
 ## Cloning this repository
 
