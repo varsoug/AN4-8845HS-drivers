@@ -35,8 +35,8 @@ plus the latest BIOS/EC firmware.
 - `InstallDriver.cmd` — installs **all** drivers from `Drivers/` in one go (see below)
 - `unInstallDriver.cmd` — batch uninstaller
 - `驱动安装指导.docx` — vendor installation guide (Chinese)
-- `bios/` — BIOS + EC firmware update package (`AN4_8845HS_AUTO.zip`, also extracted
-  in place for browsing — see below)
+- `bios/` — BIOS + EC firmware update package, extracted from the official archive
+  (see below)
 
 ## How to install
 
@@ -56,9 +56,9 @@ plus the latest BIOS/EC firmware.
 
 ## BIOS update
 
-`bios/AN4_8845HS_AUTO.zip` (from the official site, June 2025) contains the BIOS and
-Embedded Controller (EC) firmware update package. The archive is also **extracted in
-place** into `bios/` so its contents can be browsed directly on GitHub:
+The `bios/` folder holds the BIOS + Embedded Controller (EC) firmware update package from
+the official site (June 2025), extracted from the vendor archive so its contents can be
+browsed directly on GitHub:
 
 - `bios/8845HS/` — BIOS image `T_BIOS_XinAoDa_PHX_FP7R2_0002.BIN` with AMI flashing tools
   (`AFUWINGUIx64.EXE` / `AFUWINx64.EXE`, run `flash.bat` as administrator)
