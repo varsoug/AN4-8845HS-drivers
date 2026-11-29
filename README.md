@@ -70,9 +70,8 @@ Per the vendor, this update *"fixes an error that caused some AN4 systems to not
 properly."*
 
 > **Warning:** flashing the BIOS/EC carries risk — if interrupted, the system may become
-> unbootable. Proceed only with a stable power supply, and follow the vendor's video
-> guide: [install BIOS.mp4](https://drive.google.com/file/d/1-DDt01nQdPZx_ry4COZhLjb-3KHNUemR/view)
-> (also linked on the official product page).
+> unbootable. Proceed only with a stable power supply and follow the vendor's
+> instructions carefully.
 
 ## Cloning this repository
 
