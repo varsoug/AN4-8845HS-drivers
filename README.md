@@ -35,7 +35,8 @@ plus the latest BIOS/EC firmware.
 - `InstallDriver.cmd` — installs **all** drivers from `Drivers/` in one go (see below)
 - `unInstallDriver.cmd` — batch uninstaller
 - `驱动安装指导.docx` — vendor installation guide (Chinese)
-- `bios/AN4_8845HS_AUTO.zip` — BIOS + EC firmware update package (see below)
+- `bios/` — BIOS + EC firmware update package (`AN4_8845HS_AUTO.zip`, also extracted
+  in place for browsing — see below)
 
 ## How to install
 
@@ -55,13 +56,15 @@ plus the latest BIOS/EC firmware.
 
 ## BIOS update
 
-`bios/AN4_8845HS_AUTO.zip` (from the official site, June 2025) contains:
+`bios/AN4_8845HS_AUTO.zip` (from the official site, June 2025) contains the BIOS and
+Embedded Controller (EC) firmware update package. The archive is also **extracted in
+place** into `bios/` so its contents can be browsed directly on GitHub:
 
-- `8845HS/` — BIOS image `T_BIOS_XinAoDa_PHX_FP7R2_0002.BIN` with AMI flashing tools
+- `bios/8845HS/` — BIOS image `T_BIOS_XinAoDa_PHX_FP7R2_0002.BIN` with AMI flashing tools
   (`AFUWINGUIx64.EXE` / `AFUWINx64.EXE`, run `flash.bat` as administrator)
-- `EC/` — Embedded Controller firmware `T_StarRiver7_EC_0004.bin` with DOS/EFI/Windows
-  flash tools
-- `StarRiver-EC.exe` — standalone EC update utility
+- `bios/EC/` — Embedded Controller firmware `T_StarRiver7_EC_0004.bin` (in `EC/ROM/`) with
+  DOS/EFI/Windows flash tools (in `EC/Tools/`)
+- `bios/StarRiver-EC.exe` — standalone EC update utility
 
 Per the vendor, this update *"fixes an error that caused some AN4 systems to not install
 properly."*

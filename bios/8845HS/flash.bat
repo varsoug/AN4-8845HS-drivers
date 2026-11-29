@@ -1,0 +1,1 @@
+AFUWINx64.EXE T_BIOS_XinAoDa_PHX_FP7R2_0002.BIN /p /n /x /b /l /k /capsule /q
